@@ -192,6 +192,29 @@ The Power BI report contains seven analytical pages and one separate technical v
 6. **Transaction Analysis**
 7. **Holiday Analysis**
 
+## Power BI Dashboard
+
+### Sales Trends — Overview
+![Sales Trends — Overview](Screenshots/Page01.png)
+
+### Sales Trends — Seasonality
+![Sales Trends — Seasonality](Screenshots/Page02.png)
+
+### Store Performance
+![Store Performance](Screenshots/Page03.png)
+
+### Product Family Performance
+![Product Family Performance](Screenshots/Page04.png)
+
+### Promotion Analysis
+![Promotion Analysis](Screenshots/Page05.png)
+
+### Transaction Analysis
+![Transaction Analysis](Screenshots/Page06.png)
+
+### Holiday Analysis
+![Holiday Analysis](Screenshots/Page07.png)
+
 ### Technical validation
 
 A separate **Measure Validations** page was retained in the Power BI file for checking DAX calculations. It is hidden from normal report navigation.
