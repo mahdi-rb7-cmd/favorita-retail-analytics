@@ -33,7 +33,7 @@ The project addresses four main objectives:
 The project uses the Corporación Favorita retail dataset, originally published for a Kaggle forecasting competition.
 
 Link of the dataset on Kaggle: 
-https://www.kaggle.com/competitions/store-sales-time-series-forecasting?utm_source=chatgpt.com
+https://www.kaggle.com/competitions/store-sales-time-series-forecasting
 
 Source tables used:
 
